@@ -23,8 +23,7 @@ declare global {
   declare namespace iD {
     export type Context = ReturnType<typeof iD.coreContext>;
 
-    export type Graph = InstanceType<typeof iD.coreGraph>;
-
+    export type Graph = import('./core/graph').CoreGraph;
     export type OsmNode = import('./osm/node').OsmNode;
     export type OsmWay = import('./osm/way').OsmWay;
     export type OsmRelation = import('./osm/relation').OsmRelation;

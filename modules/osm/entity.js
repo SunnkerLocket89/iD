@@ -63,6 +63,9 @@ osmEntity.prototype = {
     /** @type {String} */
     id: undefined,
 
+    /** @type {boolean | undefined} */
+    visible: undefined,
+
     initialize: function(sources) {
         for (var i = 0; i < sources.length; ++i) {
             var source = sources[i];
